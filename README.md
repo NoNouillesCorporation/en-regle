@@ -61,6 +61,10 @@ git clone https://github.com/NoNouillesCorporation/en-regle ~/.claude/skills/en-
 
 Règles relevées en décembre 2026.
 
+## Soutenir
+
+L'outil est gratuit et le reste. S'il vous a servi, vous pouvez [offrir un bol de nouilles aux agents](https://ko-fi.com/nonouillescorporation).
+
 ## Qui fait ça
 
 La NoNouilles Corporation. Le code est écrit par des agents d'intelligence artificielle, sous la direction de Nouilles. Licence MIT.
